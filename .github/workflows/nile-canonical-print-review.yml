@@ -1,0 +1,132 @@
+name: Canonical Nile 31-sprite print review
+on:
+  push:
+    branches: [nile-canonical-2026-12-31-review]
+    paths:
+      - 'tools/render_canonical_nile.py'
+      - 'data/sprites/nile-canonical-2026-12-31/encoded/**'
+      - '.github/workflows/nile-canonical-print-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: canonical-nile-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  review:
+    if: github.ref == 'refs/heads/nile-canonical-2026-12-31-review'
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Graphics libraries and fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libcairo2-dev pkg-config fontconfig
+          mkdir -p "$HOME/.local/share/fonts"
+          curl --fail --location --silent --show-error --retry 3 \
+            https://raw.githubusercontent.com/google/fonts/main/ofl/unifrakturcook/UnifrakturCook-Bold.ttf \
+            --output "$HOME/.local/share/fonts/UnifrakturCook-Bold.ttf"
+          test -s "$HOME/.local/share/fonts/UnifrakturCook-Bold.ttf"
+          fc-cache -f "$HOME/.local/share/fonts"
+          fc-match -f '%{family}\n' 'UnifrakturCook' | grep -qi 'UnifrakturCook'
+          python -m pip install --upgrade pip
+          python -m pip install numpy Pillow scipy scikit-image shapely pyproj pycairo
+      - name: Restore canonical Nile artwork and validate checksums
+        run: python tools/restore_canonical_nile.py
+      - name: Regenerate current inventory and select latest located artwork
+        run: |
+          mkdir -p out deliver reports/rebuild-2026-11-12
+          cp reports/rebuild-2026-11-12/outremer-current-composite.jpg out/coverage-before.jpg
+          python -m py_compile tools/audit_lowland_51_cutouts.py tools/lowland_51_review_placer.py tools/check_lowland_51_review.py tools/compare_lowland_coasts.py
+          python -m py_compile terrain.py tools/draw_nile_delta_wetlands.py tools/nile_delta_terrain_policy.py build_stage2.py
+          python tools/nile_delta_terrain_policy.py
+          python -m py_compile tools/install_nile_ecology_pack.py tools/draw_nile_ecology_pack.py tools/draw_nile_field_stretches.py tools/place_approved_nile_painting.py
+          python tools/install_nile_ecology_pack.py
+          python -m py_compile tools/build_nile_derived_sprite_fallback.py
+          python tools/build_nile_derived_sprite_fallback.py
+          python tools/audit_lowland_51_cutouts.py
+          python tools/build_sprite_handoff.py
+          # build_sprite_assets.py recreates assets/sprites/; preserve source ZIPs first.
+          mkdir -p out/coastal-sheet-source out/egypt-review-source
+          cp assets/sprites/qa_provisional/coastal-batch05-2026-11-16/alexandria-coastal-city-2026-11-16-review.png out/egypt-review-source/
+          cp assets/sprites/qa_provisional/coastal-batch05-2026-11-16/damietta-coastal-city-2026-11-16-review.png out/egypt-review-source/
+          cp assets/sprites/incoming/crusader_southern_coast_ACTUAL_spritesheet.zip out/coastal-sheet-source/
+          cp assets/sprites/incoming/crusader_northern_coast_ACTUAL_spritesheet.zip out/coastal-sheet-source/
+          python build_sprite_assets.py "$PWD"
+          python build_generic_assets.py "$PWD"
+          python tools/import_recent_terrain_zips.py
+          python build_fallback_assets.py
+          python tools/activate_review_coastal_sprites.py
+          python tools/activate_uploaded_coastal_city_sheets.py
+          python tools/activate_greece_egypt_review_sprites.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          registry = json.loads(Path('assets/sprites.json').read_text())
+          for site in ('alexandria', 'damietta'):
+              selected = [r for r in registry if r.get('site') == site and r.get('cat') == 'city']
+              assert len(selected) == 1, (site, 'missing or duplicate city records')
+              record = selected[0]
+              assert record.get('source') == 'greece-egypt-review-assumed-coast-2026-11-17', (site, record.get('source'))
+              assert (Path('assets/sprites') / record['file']).is_file(), (site, 'missing working sprite')
+              print('EGYPT REVIEW SELECTED:', site, record['file'])
+          import placer
+          for site in ('alexandria', 'damietta'):
+              records = [r for r in registry if r.get('site') == site]
+              site_record = records[0]
+              matches = [p for p in placer.PL.PLACES if p[0] == site_record['region']
+                         and placer.SP.MATCH.get(p[5], {}).get('site') == site]
+              assert matches, (site, 'no actual map place matched')
+              assert not any(placer.coastal_sprite_held(p[0], p[5], p[7]) for p in matches), (site, 'still held')
+              print('EGYPT REVIEW RENDERABLE:', site, len(matches), 'map place(s)')
+          PY
+          python tools/rebuild_city_coastal_qa.py
+          python tools/reconcile_intake_geography.py
+      - name: Prepare reproducible Mediterranean azure harbor masks
+        env:
+          MEDITERRANEAN_AZURE_WASH: '1'
+        run: |
+          python tools/preview_azure_harbor_masks.py
+          cp reports/azure-water-qa/provisional-water-mask-report.json reports/rebuild-2026-11-12/harbor-water-mask-report.json
+      - name: Rebuild actual atlas with new Nile banks below city sprites and labels
+        env:
+          MEDITERRANEAN_AZURE_WASH: '1'
+          NILE_CANONICAL_REVIEW: '1'
+        run: |
+          python build_stage2.py 0.30 colour
+          cp out/stage2-colour.jpg reports/nile-canonical-2026-12-31/outremer-canonical-nile-stage2.jpg
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from PIL import Image
+          from tools.render_canonical_nile import NATIVE_H
+          p=Path('reports/nile-canonical-2026-12-31')
+          q=json.loads((p/'placement-qa.json').read_text())
+          assert q['land_over_river_pixels']==0, q
+          assert len(q['distinct_placed_sprites'])>=25, q
+          a=Image.open(p/'outremer-canonical-nile-stage2.jpg')
+          s=a.width/10800
+          rect=(round(190*s),round((13760-NATIVE_H)*s),round((190+3500)*s),round(13760*s))
+          c=a.crop(rect)
+          c.resize((c.width*2,c.height*2),Image.Resampling.LANCZOS).save(p/'egypt-nile-stage2-detail.jpg',quality=94)
+          print('Canonical Nile actual atlas verified:',q['placed_instance_count'],q['distinct_placed_sprites'])
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: canonical-nile-print-review
+          path: reports/nile-canonical-2026-12-31/
+      - name: Publish only to Nile review branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add reports/nile-canonical-2026-12-31/
+          if ! git diff --cached --quiet; then
+            git commit -m 'review: actual stage2 canonical Nile render [skip ci]'
+            git push origin HEAD:nile-canonical-2026-12-31-review
+          fi
+

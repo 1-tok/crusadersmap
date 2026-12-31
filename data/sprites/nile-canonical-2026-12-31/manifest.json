@@ -1,0 +1,719 @@
+{
+  "date": "2026-12-31",
+  "package_status": "source intake; NOT placement-approved",
+  "source_png_count": 31,
+  "originals_preserved_byte_for_byte": true,
+  "all_zip_crc_passed": true,
+  "all_png_decode_passed": true,
+  "sprite_20": {
+    "supersedes_sha256": "6bab4199338953716e4b3c3e835ff653d863391d609208852fb66be47a1513e6",
+    "canonical_sha256": "562c7482e719ca973660d04bbde5907e1ea070956b2c69cd97a0a4f2863dbc7a",
+    "visual_check": "Blue river runs continuously diagonally from left edge near upper corner to right edge near lower corner; does not touch bottom; farmland is above/right of river. RGB white background; alpha cutout required.",
+    "approximate_blue_pixel_runs_at_outer_edges": {
+      "left": [
+        [
+          187,
+          243
+        ]
+      ],
+      "right": [
+        [
+          1141,
+          1185
+        ]
+      ],
+      "top": [],
+      "bottom": []
+    }
+  },
+  "qa_flags": {
+    "all": "RGB source PNGs, no alpha; cutout/background isolation and seam previews required before placement. No transformations applied.",
+    "17 and 21": "Previous QA reported near-edge rather than flush shoreline. Check seam.",
+    "18, 23, 24": "Previous QA reported corner-grazing exits. Check joining.",
+    "27/28 and 29/30": "Previous QA reported pair shoreline mismatch. Verify alignment or repaint before approval."
+  },
+  "entries": [
+    {
+      "sprite": 1,
+      "name": "nile_01_wheat_village_east.png",
+      "source_zip": "nile_sprites_01-04.zip",
+      "size_bytes": 3792991,
+      "width": 724,
+      "height": 2172,
+      "color_mode": "RGB",
+      "sha256": "32ad02646095306e4a58a9c0904a305441726fd07938bad55b3711512295ac55",
+      "derived": {
+        "art": "renderer/nile_01_wheat_village_east.webp",
+        "water_mask": "renderer/nile_01_wheat_village_east.water.png",
+        "pixel_size": [
+          240,
+          720
+        ],
+        "sha256": "120f8a8b9a641f4bc6dfe7329cfa3df8c40ad357c0cee2c77e658ddc2e2cd5ba",
+        "water_mask_sha256": "ac80c3dfe57106019be820181aeddbc61dba8b7aed34e2a1d7e90e19fc3a268b",
+        "background_removed_px": 0,
+        "mapped_water_removed_px": 26183
+      }
+    },
+    {
+      "sprite": 2,
+      "name": "nile_02_palm_groves_west.png",
+      "source_zip": "nile_sprites_01-04.zip",
+      "size_bytes": 3347484,
+      "width": 724,
+      "height": 2172,
+      "color_mode": "RGB",
+      "sha256": "0e6a22005343fc3eea6393fe4c08ccad240a01628c955c7c199b6a9fb226b4d6",
+      "derived": {
+        "art": "renderer/nile_02_palm_groves_west.webp",
+        "water_mask": "renderer/nile_02_palm_groves_west.water.png",
+        "pixel_size": [
+          240,
+          720
+        ],
+        "sha256": "7470222dec0042a0796a20c445ab776279de55b3685f243dbe3df9041d963e9c",
+        "water_mask_sha256": "33eda1f34b61efc42e96302586db1aae1c144bfdf495ca7667e9f4a5b9f1548f",
+        "background_removed_px": 15040,
+        "mapped_water_removed_px": 27707
+      }
+    },
+    {
+      "sprite": 3,
+      "name": "nile_03_limestone_cliffs_east.png",
+      "source_zip": "nile_sprites_01-04.zip",
+      "size_bytes": 3060973,
+      "width": 724,
+      "height": 2172,
+      "color_mode": "RGB",
+      "sha256": "21fe1814ff31e7f15e32f68061edbe7b4335c56d5b1a736f49e377012d37bf82",
+      "derived": {
+        "art": "renderer/nile_03_limestone_cliffs_east.webp",
+        "water_mask": "renderer/nile_03_limestone_cliffs_east.water.png",
+        "pixel_size": [
+          240,
+          720
+        ],
+        "sha256": "ded72e9e3635a8f36460618cc4c72b4151b50870c9c8a5147a1222f5f550ffd6",
+        "water_mask_sha256": "0de2ebdda9579ba7530334bc5932a0295ae22e84185bf30d17d8e3310451449b",
+        "background_removed_px": 30373,
+        "mapped_water_removed_px": 17682
+      }
+    },
+    {
+      "sprite": 4,
+      "name": "nile_04_papyrus_marsh_west.png",
+      "source_zip": "nile_sprites_01-04.zip",
+      "size_bytes": 3428406,
+      "width": 724,
+      "height": 2172,
+      "color_mode": "RGB",
+      "sha256": "a3a9cac802afd8fd27834003380c879c7b6f011ce1db063804525ad6f4abc770",
+      "derived": {
+        "art": "renderer/nile_04_papyrus_marsh_west.webp",
+        "water_mask": "renderer/nile_04_papyrus_marsh_west.water.png",
+        "pixel_size": [
+          240,
+          720
+        ],
+        "sha256": "0dbdd88a74e57722805d4eeb422e0397d5e4b306d9d00ab7b3bc8b00679ebd9d",
+        "water_mask_sha256": "fb5153836d811ba75b42926b1ced9ae4950e2b21c2de66ee9d88d636a37eba8d",
+        "background_removed_px": 15077,
+        "mapped_water_removed_px": 24245
+      }
+    },
+    {
+      "sprite": 5,
+      "name": "nile_05_delta_east.png",
+      "source_zip": "nile_sprites_05-08.zip",
+      "size_bytes": 3343271,
+      "width": 724,
+      "height": 2172,
+      "color_mode": "RGB",
+      "sha256": "4968e1b4e26384a1713cbcc26006a4759e06c278a05cd3e463e9925a03bf8dce",
+      "derived": {
+        "art": "renderer/nile_05_delta_east.webp",
+        "water_mask": "renderer/nile_05_delta_east.water.png",
+        "pixel_size": [
+          240,
+          720
+        ],
+        "sha256": "124134d5508b9eadad003f2355916decc4703b8d989323b68a5eb8aa9f5788b8",
+        "water_mask_sha256": "6304445c6e647fe2bb3de97d031aff5120b69882baaa21445431735a26f9f1ff",
+        "background_removed_px": 23779,
+        "mapped_water_removed_px": 17358
+      }
+    },
+    {
+      "sprite": 6,
+      "name": "nile_06_memphis_saqqara_west.png",
+      "source_zip": "nile_sprites_05-08.zip",
+      "size_bytes": 3278161,
+      "width": 724,
+      "height": 2172,
+      "color_mode": "RGB",
+      "sha256": "4e033a32bbf90d4f0ada914b4e4450ab05a6431f039945efc7a4b96deb471ee0",
+      "derived": {
+        "art": "renderer/nile_06_memphis_saqqara_west.webp",
+        "water_mask": "renderer/nile_06_memphis_saqqara_west.water.png",
+        "pixel_size": [
+          240,
+          720
+        ],
+        "sha256": "c68fd29f7343dda2147b4e3ec48d31944c74a11c249aa05a5c1870f15e973598",
+        "water_mask_sha256": "1a938cd278dad613daf70d7d34f2b3f57a80b9a26323ca32191587c6c88dbd61",
+        "background_removed_px": 14296,
+        "mapped_water_removed_px": 24455
+      }
+    },
+    {
+      "sprite": 7,
+      "name": "nile_07_cairo_east.png",
+      "source_zip": "nile_sprites_05-08.zip",
+      "size_bytes": 3138322,
+      "width": 724,
+      "height": 2172,
+      "color_mode": "RGB",
+      "sha256": "1fd2635cc6fdd48e31c12fc9abc8ce1dcbc0917b05fadafb73ac0cb685c98471",
+      "derived": {
+        "art": "renderer/nile_07_cairo_east.webp",
+        "water_mask": "renderer/nile_07_cairo_east.water.png",
+        "pixel_size": [
+          240,
+          720
+        ],
+        "sha256": "f9651b2c76b6834f9775f50c098b63af745a0499fdbffe8e204de11eef6f414b",
+        "water_mask_sha256": "c997ede762391e2779c2e177cdff0259aac85d6d99c6baa989dfda057201e971",
+        "background_removed_px": 34427,
+        "mapped_water_removed_px": 14409
+      }
+    },
+    {
+      "sprite": 8,
+      "name": "nile_08_giza_west.png",
+      "source_zip": "nile_sprites_05-08.zip",
+      "size_bytes": 3351227,
+      "width": 724,
+      "height": 2172,
+      "color_mode": "RGB",
+      "sha256": "919e6a6abe21d8d5a259be6221c09ec4e1e78d3aa759165d4a66b06af09bb995",
+      "derived": {
+        "art": "renderer/nile_08_giza_west.webp",
+        "water_mask": "renderer/nile_08_giza_west.water.png",
+        "pixel_size": [
+          240,
+          720
+        ],
+        "sha256": "b721ed741c4d8cd1909bbdc6e5b807375899e9f064083a7383d6ee22411d35a6",
+        "water_mask_sha256": "e51208ddc82dd32e6493dacb8ab685e49d8e64f4e9a5437320a8a4149b0bf94e",
+        "background_removed_px": 16539,
+        "mapped_water_removed_px": 23200
+      }
+    },
+    {
+      "sprite": 9,
+      "name": "nile_09_meidum_fayum_west.png",
+      "source_zip": "nile_sprites_09-12.zip",
+      "size_bytes": 3393181,
+      "width": 724,
+      "height": 2172,
+      "color_mode": "RGB",
+      "sha256": "0980671985293d5d308ad2d8b4083ab2fe6e6a1723d78336df0a2871d9c312e4",
+      "derived": {
+        "art": "renderer/nile_09_meidum_fayum_west.webp",
+        "water_mask": "renderer/nile_09_meidum_fayum_west.water.png",
+        "pixel_size": [
+          240,
+          720
+        ],
+        "sha256": "e7d56363dac0fabb98eee1ea89957c5d2be2686ed83f1711cb1b0a99bb89321a",
+        "water_mask_sha256": "3ab27a719f0b98d11fc6fe3e54d322f0fdd250b6c4f721c6a52143d599937390",
+        "background_removed_px": 15918,
+        "mapped_water_removed_px": 25814
+      }
+    },
+    {
+      "sprite": 10,
+      "name": "nile_10_minya_east.png",
+      "source_zip": "nile_sprites_09-12.zip",
+      "size_bytes": 3191937,
+      "width": 724,
+      "height": 2172,
+      "color_mode": "RGB",
+      "sha256": "f35b99853fa9921bde9e5f2186775c3f7b1edc0a79d226508a607ac65aca7360",
+      "derived": {
+        "art": "renderer/nile_10_minya_east.webp",
+        "water_mask": "renderer/nile_10_minya_east.water.png",
+        "pixel_size": [
+          240,
+          720
+        ],
+        "sha256": "1ef83fbaa1e64af3c67c834adeb0118f523dfc0ea21574440fb65a2e80c8e458",
+        "water_mask_sha256": "bc381de6a1b3ce6662d713163923b1f53363899c1799681c4060fa615c082161",
+        "background_removed_px": 31080,
+        "mapped_water_removed_px": 13599
+      }
+    },
+    {
+      "sprite": 11,
+      "name": "nile_11_hermopolis_west.png",
+      "source_zip": "nile_sprites_09-12.zip",
+      "size_bytes": 3311436,
+      "width": 724,
+      "height": 2172,
+      "color_mode": "RGB",
+      "sha256": "30a9662cdf8d6384765e03ae5d7b1e91d53ffbde441f11e00fa2bc564df3ffa7",
+      "derived": {
+        "art": "renderer/nile_11_hermopolis_west.webp",
+        "water_mask": "renderer/nile_11_hermopolis_west.water.png",
+        "pixel_size": [
+          240,
+          720
+        ],
+        "sha256": "5771a4ab590f630ae4e5c75d6731e350c491bb71ceaea242aef97a29edc46a0e",
+        "water_mask_sha256": "bda1263b3c143fe3067d8e8e597032fb98df9bb54a4f2d0f3e47cd98af8230c7",
+        "background_removed_px": 16160,
+        "mapped_water_removed_px": 21639
+      }
+    },
+    {
+      "sprite": 12,
+      "name": "nile_12_beni_hasan_east.png",
+      "source_zip": "nile_sprites_09-12.zip",
+      "size_bytes": 3151841,
+      "width": 724,
+      "height": 2172,
+      "color_mode": "RGB",
+      "sha256": "a5b850e389761b11f3dbd9e68dc3dc6150c26c3a34ae2febc867c724fa5906c6",
+      "derived": {
+        "art": "renderer/nile_12_beni_hasan_east.webp",
+        "water_mask": "renderer/nile_12_beni_hasan_east.water.png",
+        "pixel_size": [
+          240,
+          720
+        ],
+        "sha256": "53b0578a5da5043f743acb22f5bb98f8b7ddf6a7d6f9930c073d0fa6cd35904b",
+        "water_mask_sha256": "44f88ebd6281fb306d00254675e789ef778ddb810300a6856021b78131277fbc",
+        "background_removed_px": 23208,
+        "mapped_water_removed_px": 19989
+      }
+    },
+    {
+      "sprite": 13,
+      "name": "nile_13_asyut_abydos_west.png",
+      "source_zip": "nile_sprites_13-16.zip",
+      "size_bytes": 3247219,
+      "width": 724,
+      "height": 2172,
+      "color_mode": "RGB",
+      "sha256": "26fff5160737e34f0a7a71f23a57dfd59bf0a65dbc909f79714ee7c845ed0f84",
+      "derived": {
+        "art": "renderer/nile_13_asyut_abydos_west.webp",
+        "water_mask": "renderer/nile_13_asyut_abydos_west.water.png",
+        "pixel_size": [
+          240,
+          720
+        ],
+        "sha256": "70c987af4bbba4f9b2ce78de81a904dc2b4e1a4ce27b10750d64e7ceebc0234c",
+        "water_mask_sha256": "ea9a30cdaff97ab5493dde89d889f6696934cd0f871cefef7561acd6bba55e42",
+        "background_removed_px": 17327,
+        "mapped_water_removed_px": 23023
+      }
+    },
+    {
+      "sprite": 14,
+      "name": "nile_14_qena_dendera_east.png",
+      "source_zip": "nile_sprites_13-16.zip",
+      "size_bytes": 3026886,
+      "width": 724,
+      "height": 2172,
+      "color_mode": "RGB",
+      "sha256": "c11c37b0b65dd21f7055a9242c4774029b7d5ff2c13a0898cbf9a629e6d9e357",
+      "derived": {
+        "art": "renderer/nile_14_qena_dendera_east.webp",
+        "water_mask": "renderer/nile_14_qena_dendera_east.water.png",
+        "pixel_size": [
+          240,
+          720
+        ],
+        "sha256": "1bfc58150286660b8eb192cc599556cd02faf59395166a438ab7aa903174d18e",
+        "water_mask_sha256": "746a8eaef1143581d7249f5f29f8026bfcd52d9468878de60a38d587c533cbe7",
+        "background_removed_px": 38402,
+        "mapped_water_removed_px": 12691
+      }
+    },
+    {
+      "sprite": 15,
+      "name": "nile_15_thebes_west.png",
+      "source_zip": "nile_sprites_13-16.zip",
+      "size_bytes": 3352714,
+      "width": 724,
+      "height": 2172,
+      "color_mode": "RGB",
+      "sha256": "9951c881571107f4e475ef6be5d172e7dd4a33e60cc8455cf85d625d5fcdf8cd",
+      "derived": {
+        "art": "renderer/nile_15_thebes_west.webp",
+        "water_mask": "renderer/nile_15_thebes_west.water.png",
+        "pixel_size": [
+          240,
+          720
+        ],
+        "sha256": "2bdbee20f8ad73d00357e1bf51d7a16494b3bb37cb3a3b1ba968feba2a0b720a",
+        "water_mask_sha256": "69532865b2d608e20f5f85c560062c9b9e44d2d7c30a07347af3b62440ea4163",
+        "background_removed_px": 15422,
+        "mapped_water_removed_px": 19200
+      }
+    },
+    {
+      "sprite": 16,
+      "name": "nile_16_aswan_east.png",
+      "source_zip": "nile_sprites_13-16.zip",
+      "size_bytes": 3287478,
+      "width": 724,
+      "height": 2172,
+      "color_mode": "RGB",
+      "sha256": "2f0800699ca8a116916ee5d51134dd6c2d87a6445c02a827b976b2d9f573385e",
+      "derived": {
+        "art": "renderer/nile_16_aswan_east.webp",
+        "water_mask": "renderer/nile_16_aswan_east.water.png",
+        "pixel_size": [
+          240,
+          720
+        ],
+        "sha256": "413b09664a6e07ec066b8bd32dd5d47e2218cf6ef82b6b0b4d73c481b9186423",
+        "water_mask_sha256": "e6cc9d7cbf2191298bb341f7c10df34782e224a97d2b526dbfb95c7cd80046b1",
+        "background_removed_px": 22404,
+        "mapped_water_removed_px": 29859
+      }
+    },
+    {
+      "sprite": 17,
+      "name": "nile_17_left30_west.png",
+      "source_zip": "nile_sprites_17-20.zip",
+      "size_bytes": 2261018,
+      "width": 1254,
+      "height": 1254,
+      "color_mode": "RGB",
+      "sha256": "567aef15ca770341464a8b231e6ff042569853d699a21f6ca4c889bea0a01f1b",
+      "derived": {
+        "art": "renderer/nile_17_left30_west.webp",
+        "water_mask": "renderer/nile_17_left30_west.water.png",
+        "pixel_size": [
+          720,
+          720
+        ],
+        "sha256": "e3aea1d0675dfb8ca7602895148a03c6392f351e8409792bfda745057a098cad",
+        "water_mask_sha256": "1aba7e81a1fa11620563f1b908b4ef969d1cee4ee95d5ce784e10432770ef301",
+        "background_removed_px": 289568,
+        "mapped_water_removed_px": 22113
+      }
+    },
+    {
+      "sprite": 18,
+      "name": "nile_18_left30_east.png",
+      "source_zip": "nile_sprites_17-20.zip",
+      "size_bytes": 2457900,
+      "width": 1254,
+      "height": 1254,
+      "color_mode": "RGB",
+      "sha256": "da331ff1de1c75ac6bc8f645a997c2557d0e9a7501b8d1e7174d867da75c652e",
+      "derived": {
+        "art": "renderer/nile_18_left30_east.webp",
+        "water_mask": "renderer/nile_18_left30_east.water.png",
+        "pixel_size": [
+          720,
+          720
+        ],
+        "sha256": "e9b528d631305999533ad673feb2a2275861d1d4af379336f57c5444a307ee85",
+        "water_mask_sha256": "2d74b38c98b14798305dd02287ebe706f69a731fec363e9bc787f5f68979309e",
+        "background_removed_px": 236635,
+        "mapped_water_removed_px": 26214
+      }
+    },
+    {
+      "sprite": 19,
+      "name": "nile_19_left50_west.png",
+      "source_zip": "nile_sprites_17-20.zip",
+      "size_bytes": 2161594,
+      "width": 1254,
+      "height": 1254,
+      "color_mode": "RGB",
+      "sha256": "1c6116112bfcd92a7329b8735c08388262bd637ef7192328192c79f0dd0381af",
+      "derived": {
+        "art": "renderer/nile_19_left50_west.webp",
+        "water_mask": "renderer/nile_19_left50_west.water.png",
+        "pixel_size": [
+          720,
+          720
+        ],
+        "sha256": "4b61c47d7c442296ae920c559a433f0227dce1d1545a80de1e32c2afe3596ea1",
+        "water_mask_sha256": "4d87961747c86c0884f1a8a359eb69ef7e5500b03dd86e30b95c239bc19cfc41",
+        "background_removed_px": 313502,
+        "mapped_water_removed_px": 18657
+      }
+    },
+    {
+      "sprite": 20,
+      "name": "nile_20_left50_east.png",
+      "source_zip": "nile_sprites_20_fix.zip",
+      "size_bytes": 2186417,
+      "width": 1254,
+      "height": 1254,
+      "color_mode": "RGB",
+      "sha256": "562c7482e719ca973660d04bbde5907e1ea070956b2c69cd97a0a4f2863dbc7a",
+      "derived": {
+        "art": "renderer/nile_20_left50_east.webp",
+        "water_mask": "renderer/nile_20_left50_east.water.png",
+        "pixel_size": [
+          720,
+          720
+        ],
+        "sha256": "76f001f0b5e66517403e527275c7c3a49a83379b370a5fa08d589d8bff53b07f",
+        "water_mask_sha256": "f5616fb83f5128ddef8545648c923c36e217023eaceb82f9534041bb6224c796",
+        "background_removed_px": 290171,
+        "mapped_water_removed_px": 19221
+      }
+    },
+    {
+      "sprite": 21,
+      "name": "nile_21_right20_west.png",
+      "source_zip": "nile_sprites_21-24.zip",
+      "size_bytes": 2169881,
+      "width": 1254,
+      "height": 1254,
+      "color_mode": "RGB",
+      "sha256": "7be41c5f7799f745ce024f960dfa3a484820e912a94b20e346b9b43d93d376fb",
+      "derived": {
+        "art": "renderer/nile_21_right20_west.webp",
+        "water_mask": "renderer/nile_21_right20_west.water.png",
+        "pixel_size": [
+          720,
+          720
+        ],
+        "sha256": "45cbffebd3b5b32b930d9b5ba04c54da1d983284c80369bb9f3d839f55e3fd35",
+        "water_mask_sha256": "33aa8db80248a102047030c25a18c7d11104cfe02cd61560f2ca752a326d45c0",
+        "background_removed_px": 306018,
+        "mapped_water_removed_px": 20102
+      }
+    },
+    {
+      "sprite": 22,
+      "name": "nile_22_right20_east.png",
+      "source_zip": "nile_sprites_21-24.zip",
+      "size_bytes": 2465560,
+      "width": 1254,
+      "height": 1254,
+      "color_mode": "RGB",
+      "sha256": "b0f5d81f87f0414caf5415a07afaf426204d9bab19ec26ef905e40d8f7454161",
+      "derived": {
+        "art": "renderer/nile_22_right20_east.webp",
+        "water_mask": "renderer/nile_22_right20_east.water.png",
+        "pixel_size": [
+          720,
+          720
+        ],
+        "sha256": "d774f374fb99c9185fe1152731f0200c20ac896e93993f40c0e134e948623af5",
+        "water_mask_sha256": "1871873bfff009f2794d57d4b509cf3aa2a278b839f39c0fd79256480033ca42",
+        "background_removed_px": 252744,
+        "mapped_water_removed_px": 20578
+      }
+    },
+    {
+      "sprite": 23,
+      "name": "nile_23_right40_west.png",
+      "source_zip": "nile_sprites_21-24.zip",
+      "size_bytes": 2262739,
+      "width": 1254,
+      "height": 1254,
+      "color_mode": "RGB",
+      "sha256": "273adb61ee3ee8e33d3928bc4723a361264d6c7cbddfc5aae160a796ca6234a2",
+      "derived": {
+        "art": "renderer/nile_23_right40_west.webp",
+        "water_mask": "renderer/nile_23_right40_west.water.png",
+        "pixel_size": [
+          720,
+          720
+        ],
+        "sha256": "b0df73a796efe14f8abeca89698a7decc5a98bcc7c96574b265c890a608be09a",
+        "water_mask_sha256": "bfa8b4970d0471568c12153c46f4855a821266e643f599bf2c37f7eb3c76191a",
+        "background_removed_px": 294994,
+        "mapped_water_removed_px": 27474
+      }
+    },
+    {
+      "sprite": 24,
+      "name": "nile_24_right40_east.png",
+      "source_zip": "nile_sprites_21-24.zip",
+      "size_bytes": 2360345,
+      "width": 1254,
+      "height": 1254,
+      "color_mode": "RGB",
+      "sha256": "5c292bf15ed06fa21c4ed7c9452ea36de88d148f649ea9803dea54ea62b9399e",
+      "derived": {
+        "art": "renderer/nile_24_right40_east.webp",
+        "water_mask": "renderer/nile_24_right40_east.water.png",
+        "pixel_size": [
+          720,
+          720
+        ],
+        "sha256": "f235973076c2e9dfc068a09ef129bc009f6e2ce43a1dfc814827e01283ab744b",
+        "water_mask_sha256": "bbe567d92587b305f0115399b7b8432844b0b6869bd6d35253e418f40dcaea7d",
+        "background_removed_px": 283916,
+        "mapped_water_removed_px": 18527
+      }
+    },
+    {
+      "sprite": 25,
+      "name": "nile_25_qena_south.png",
+      "source_zip": "nile_sprites_25-28.zip",
+      "size_bytes": 2365540,
+      "width": 2172,
+      "height": 724,
+      "color_mode": "RGB",
+      "sha256": "0c662ee2dd7b5f507cce39c2a98d8304d42b85eb4a3cb3ca267f8378ff7bf82f",
+      "derived": {
+        "art": "renderer/nile_25_qena_south.webp",
+        "water_mask": "renderer/nile_25_qena_south.water.png",
+        "pixel_size": [
+          720,
+          240
+        ],
+        "sha256": "a328053248218964d8dfd6007fa9ee8a4f61b74da59c320c305dad4a77b78226",
+        "water_mask_sha256": "99c80d4fbb4ec2e7666767a20de3d75421354418008ac9db2fe458da9a7c88cd",
+        "background_removed_px": 97959,
+        "mapped_water_removed_px": 4496
+      }
+    },
+    {
+      "sprite": 26,
+      "name": "nile_26_qena_north.png",
+      "source_zip": "nile_sprites_25-28.zip",
+      "size_bytes": 2342229,
+      "width": 2172,
+      "height": 724,
+      "color_mode": "RGB",
+      "sha256": "a18ca36a440e3c396d8560392df7ca5246fe2bc265b29c25fc7cf58a9900c542",
+      "derived": {
+        "art": "renderer/nile_26_qena_north.webp",
+        "water_mask": "renderer/nile_26_qena_north.water.png",
+        "pixel_size": [
+          720,
+          240
+        ],
+        "sha256": "017dd2a248852b6288b9f468d45002d849ae162fc053c502db408f968fff4234",
+        "water_mask_sha256": "ae8f8950e095d19115eb2c3328ecd5b2c7ca6d8b25f723a15e6ce3250050924b",
+        "background_removed_px": 87325,
+        "mapped_water_removed_px": 6470
+      }
+    },
+    {
+      "sprite": 27,
+      "name": "nile_27_qena_outer.png",
+      "source_zip": "nile_sprites_25-28.zip",
+      "size_bytes": 2311791,
+      "width": 1254,
+      "height": 1254,
+      "color_mode": "RGB",
+      "sha256": "4dbf358dac5fff15fdc9770548b72b0384b5c0f8b16229429f317b8a85f89b1d",
+      "derived": {
+        "art": "renderer/nile_27_qena_outer.webp",
+        "water_mask": "renderer/nile_27_qena_outer.water.png",
+        "pixel_size": [
+          720,
+          720
+        ],
+        "sha256": "907db1e7919ad6988a22e1711fe3e168fd5ab1973b350afba0e927f42550c167",
+        "water_mask_sha256": "6a16643ed8ca11f0b44ec385db13feeb4b51c2b6c388421a30614ec612586683",
+        "background_removed_px": 282900,
+        "mapped_water_removed_px": 28155
+      }
+    },
+    {
+      "sprite": 28,
+      "name": "nile_28_qena_inner.png",
+      "source_zip": "nile_sprites_25-28.zip",
+      "size_bytes": 1938995,
+      "width": 1254,
+      "height": 1254,
+      "color_mode": "RGB",
+      "sha256": "66fdc9c9461e926993fc1558337893c5384165d7af9b488862630889513dc34f",
+      "derived": {
+        "art": "renderer/nile_28_qena_inner.webp",
+        "water_mask": "renderer/nile_28_qena_inner.water.png",
+        "pixel_size": [
+          720,
+          720
+        ],
+        "sha256": "36146a7cc9d8ea237a8cc1795fd2c3b147cfdaba68321780fd2c5d592d313766",
+        "water_mask_sha256": "011e97a2c5ef4f29092f16f90f7d822cfdccebe36d7f319a232171927eca21b5",
+        "background_removed_px": 340489,
+        "mapped_water_removed_px": 24451
+      }
+    },
+    {
+      "sprite": 29,
+      "name": "nile_29_nag_hammadi_outer.png",
+      "source_zip": "nile_sprites_29-31.zip",
+      "size_bytes": 2413250,
+      "width": 1254,
+      "height": 1254,
+      "color_mode": "RGB",
+      "sha256": "f8acb9f7b6302901800c8c1ec3352e72ea0eeef0f9c954a40a9989a7173ff4c3",
+      "derived": {
+        "art": "renderer/nile_29_nag_hammadi_outer.webp",
+        "water_mask": "renderer/nile_29_nag_hammadi_outer.water.png",
+        "pixel_size": [
+          720,
+          720
+        ],
+        "sha256": "dcaaa30c21fe45c76a1e2736a5cf6d2138ea41faca231e1ceee45111f8ad9a6b",
+        "water_mask_sha256": "f194d57d044d84426edc0ddc841c19c3a3ffdb44a8ee418fc7202aeba0437037",
+        "background_removed_px": 261336,
+        "mapped_water_removed_px": 27767
+      }
+    },
+    {
+      "sprite": 30,
+      "name": "nile_30_nag_hammadi_inner.png",
+      "source_zip": "nile_sprites_29-31.zip",
+      "size_bytes": 2077420,
+      "width": 1254,
+      "height": 1254,
+      "color_mode": "RGB",
+      "sha256": "33a9ac068165e974fd2ecf9862c52303bbd3f5226036be61b440221ee22a3d55",
+      "derived": {
+        "art": "renderer/nile_30_nag_hammadi_inner.webp",
+        "water_mask": "renderer/nile_30_nag_hammadi_inner.water.png",
+        "pixel_size": [
+          720,
+          720
+        ],
+        "sha256": "6486b5024dd6af65f1b2f0bc65318def1d77bd4610be01bef32416357a33ae3d",
+        "water_mask_sha256": "1c5391a98482dade33ce9796d4dda51abbe99d2949acf25979c2bd43f3397180",
+        "background_removed_px": 317817,
+        "mapped_water_removed_px": 31284
+      }
+    },
+    {
+      "sprite": 31,
+      "name": "nile_31_delta_apex.png",
+      "source_zip": "nile_sprites_29-31.zip",
+      "size_bytes": 3488775,
+      "width": 1254,
+      "height": 1254,
+      "color_mode": "RGB",
+      "sha256": "9e180414b18789041cf46502a84f5ea1fa4b1c1ed69948c601f11714a9f7afbd",
+      "derived": {
+        "art": "renderer/nile_31_delta_apex.webp",
+        "water_mask": "renderer/nile_31_delta_apex.water.png",
+        "pixel_size": [
+          720,
+          720
+        ],
+        "sha256": "f4f20a97b4ece349994ed7e6b5ee35297fc7e75bf2d8389d3dbb2437702ef78b",
+        "water_mask_sha256": "0524bc07705ac436c2193475bfdf78555c871df89696cb2177c8f2e118214443",
+        "background_removed_px": 70903,
+        "mapped_water_removed_px": 64783
+      }
+    }
+  ]
+}
