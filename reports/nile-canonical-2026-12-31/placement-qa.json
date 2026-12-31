@@ -1065,7 +1065,7 @@
         1688
       ],
       "art_retention": 0.878,
-      "water_fit_mean_px_at_30pct": 0.74,
+      "water_fit_mean_px_at_30pct": 0.75,
       "river_land_overlap_px": 0,
       "rotation_degrees": 0,
       "mirror": false,
@@ -1571,7 +1571,7 @@
         2977
       ],
       "art_retention": 0.844,
-      "water_fit_mean_px_at_30pct": 1.75,
+      "water_fit_mean_px_at_30pct": 1.74,
       "river_land_overlap_px": 0,
       "rotation_degrees": 0,
       "mirror": false,
@@ -2773,6 +2773,5 @@
       "mirror": false,
       "uniform_scale": 0.25833
     }
-  ],
-  "local_preview": "Georeferenced overlay on unchanged November atlas; existing title and principal labels protected. Full layer is rendered under labels in stage2."
+  ]
 }
