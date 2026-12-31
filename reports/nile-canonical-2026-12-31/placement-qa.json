@@ -1,0 +1,2778 @@
+{
+  "status": "canonical_sprite_map_scale_review_not_production_approved",
+  "source_batch": "31 Dec 2026 canonical",
+  "source_count": 31,
+  "placed_instance_count": 117,
+  "distinct_placed_sprites": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "unplaced_sprites": [
+    16
+  ],
+  "intentional_holds": {
+    "16": "Aswan is outside the Egypt inset (to Thebes)"
+  },
+  "counts_by_sprite": {
+    "4": 4,
+    "5": 4,
+    "19": 11,
+    "20": 11,
+    "17": 8,
+    "18": 8,
+    "2": 3,
+    "1": 3,
+    "21": 7,
+    "22": 7,
+    "23": 7,
+    "24": 7,
+    "8": 1,
+    "7": 2,
+    "6": 2,
+    "9": 3,
+    "3": 3,
+    "11": 3,
+    "10": 2,
+    "12": 3,
+    "13": 1,
+    "25": 5,
+    "26": 5,
+    "15": 1,
+    "14": 1,
+    "27": 1,
+    "28": 1,
+    "29": 1,
+    "30": 1,
+    "31": 1
+  },
+  "river_source": "Natural Earth Nile, Rosetta Branch, Damietta Branch; mapped OSM junction",
+  "sprite_water_policy": "source water isolated; real map geometry controls blue river continuity; no invented source shoreline joins",
+  "land_over_river_pixels": 0,
+  "source_to_map_scale": 0.6,
+  "native_inset_px": [
+    3500,
+    4674
+  ],
+  "placement_records": [
+    {
+      "sprite": 4,
+      "source": "nile_04_papyrus_marsh_west.png",
+      "side": "west",
+      "route": "Rosetta Branch",
+      "station": 53,
+      "anchor_lonlat": [
+        30.49429,
+        31.23782
+      ],
+      "bounds_native_px": [
+        543,
+        240,
+        628,
+        493
+      ],
+      "art_retention": 0.638,
+      "water_fit_mean_px_at_30pct": 5.11,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 5,
+      "source": "nile_05_delta_east.png",
+      "side": "east",
+      "route": "Rosetta Branch",
+      "station": 53,
+      "anchor_lonlat": [
+        30.49429,
+        31.23782
+      ],
+      "bounds_native_px": [
+        618,
+        225,
+        703,
+        478
+      ],
+      "art_retention": 0.831,
+      "water_fit_mean_px_at_30pct": 3.69,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 19,
+      "source": "nile_19_left50_west.png",
+      "side": "west",
+      "route": "Rosetta Branch",
+      "station": 88,
+      "anchor_lonlat": [
+        30.63129,
+        31.14052
+      ],
+      "bounds_native_px": [
+        542,
+        358,
+        782,
+        598
+      ],
+      "art_retention": 0.801,
+      "water_fit_mean_px_at_30pct": 3.12,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 20,
+      "source": "nile_20_left50_east.png",
+      "side": "east",
+      "route": "Rosetta Branch",
+      "station": 88,
+      "anchor_lonlat": [
+        30.63129,
+        31.14052
+      ],
+      "bounds_native_px": [
+        570,
+        347,
+        810,
+        587
+      ],
+      "art_retention": 0.752,
+      "water_fit_mean_px_at_30pct": 2.65,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 17,
+      "source": "nile_17_left30_west.png",
+      "side": "west",
+      "route": "Rosetta Branch",
+      "station": 123,
+      "anchor_lonlat": [
+        30.75652,
+        30.99354
+      ],
+      "bounds_native_px": [
+        593,
+        420,
+        833,
+        660
+      ],
+      "art_retention": 0.878,
+      "water_fit_mean_px_at_30pct": 1.23,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 18,
+      "source": "nile_18_left30_east.png",
+      "side": "east",
+      "route": "Rosetta Branch",
+      "station": 123,
+      "anchor_lonlat": [
+        30.75652,
+        30.99354
+      ],
+      "bounds_native_px": [
+        695,
+        453,
+        935,
+        693
+      ],
+      "art_retention": 0.829,
+      "water_fit_mean_px_at_30pct": 1.17,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 2,
+      "source": "nile_02_palm_groves_west.png",
+      "side": "west",
+      "route": "Rosetta Branch",
+      "station": 158,
+      "anchor_lonlat": [
+        30.78641,
+        30.84288
+      ],
+      "bounds_native_px": [
+        698,
+        547,
+        783,
+        800
+      ],
+      "art_retention": 0.886,
+      "water_fit_mean_px_at_30pct": 0.71,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 1,
+      "source": "nile_01_wheat_village_east.png",
+      "side": "east",
+      "route": "Rosetta Branch",
+      "station": 158,
+      "anchor_lonlat": [
+        30.78641,
+        30.84288
+      ],
+      "bounds_native_px": [
+        768,
+        540,
+        853,
+        793
+      ],
+      "art_retention": 0.853,
+      "water_fit_mean_px_at_30pct": 0.47,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 4,
+      "source": "nile_04_papyrus_marsh_west.png",
+      "side": "west",
+      "route": "Rosetta Branch",
+      "station": 193,
+      "anchor_lonlat": [
+        30.78253,
+        30.76372
+      ],
+      "bounds_native_px": [
+        707,
+        607,
+        792,
+        860
+      ],
+      "art_retention": 0.876,
+      "water_fit_mean_px_at_30pct": 0.34,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 5,
+      "source": "nile_05_delta_east.png",
+      "side": "east",
+      "route": "Rosetta Branch",
+      "station": 193,
+      "anchor_lonlat": [
+        30.78253,
+        30.76372
+      ],
+      "bounds_native_px": [
+        782,
+        592,
+        867,
+        845
+      ],
+      "art_retention": 0.871,
+      "water_fit_mean_px_at_30pct": 0.18,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 17,
+      "source": "nile_17_left30_west.png",
+      "side": "west",
+      "route": "Rosetta Branch",
+      "station": 228,
+      "anchor_lonlat": [
+        30.81829,
+        30.59494
+      ],
+      "bounds_native_px": [
+        657,
+        720,
+        897,
+        960
+      ],
+      "art_retention": 0.804,
+      "water_fit_mean_px_at_30pct": 4.61,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 18,
+      "source": "nile_18_left30_east.png",
+      "side": "east",
+      "route": "Rosetta Branch",
+      "station": 228,
+      "anchor_lonlat": [
+        30.81829,
+        30.59494
+      ],
+      "bounds_native_px": [
+        745,
+        727,
+        985,
+        967
+      ],
+      "art_retention": 0.846,
+      "water_fit_mean_px_at_30pct": 2.31,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 2,
+      "source": "nile_02_palm_groves_west.png",
+      "side": "west",
+      "route": "Rosetta Branch",
+      "station": 263,
+      "anchor_lonlat": [
+        30.84971,
+        30.44736
+      ],
+      "bounds_native_px": [
+        750,
+        832,
+        835,
+        1085
+      ],
+      "art_retention": 0.782,
+      "water_fit_mean_px_at_30pct": 0.87,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 1,
+      "source": "nile_01_wheat_village_east.png",
+      "side": "east",
+      "route": "Rosetta Branch",
+      "station": 263,
+      "anchor_lonlat": [
+        30.84971,
+        30.44736
+      ],
+      "bounds_native_px": [
+        807,
+        825,
+        892,
+        1078
+      ],
+      "art_retention": 0.787,
+      "water_fit_mean_px_at_30pct": 0.61,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 17,
+      "source": "nile_17_left30_west.png",
+      "side": "west",
+      "route": "Rosetta Branch",
+      "station": 298,
+      "anchor_lonlat": [
+        30.86563,
+        30.33522
+      ],
+      "bounds_native_px": [
+        727,
+        933,
+        967,
+        1173
+      ],
+      "art_retention": 0.779,
+      "water_fit_mean_px_at_30pct": 1.47,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 18,
+      "source": "nile_18_left30_east.png",
+      "side": "east",
+      "route": "Rosetta Branch",
+      "station": 298,
+      "anchor_lonlat": [
+        30.86563,
+        30.33522
+      ],
+      "bounds_native_px": [
+        802,
+        927,
+        1042,
+        1167
+      ],
+      "art_retention": 0.746,
+      "water_fit_mean_px_at_30pct": 0.5,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 19,
+      "source": "nile_19_left50_west.png",
+      "side": "west",
+      "route": "Rosetta Branch",
+      "station": 333,
+      "anchor_lonlat": [
+        30.98543,
+        30.21988
+      ],
+      "bounds_native_px": [
+        800,
+        1020,
+        1040,
+        1260
+      ],
+      "art_retention": 0.633,
+      "water_fit_mean_px_at_30pct": 1.24,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 20,
+      "source": "nile_20_left50_east.png",
+      "side": "east",
+      "route": "Rosetta Branch",
+      "station": 333,
+      "anchor_lonlat": [
+        30.98543,
+        30.21988
+      ],
+      "bounds_native_px": [
+        828,
+        1008,
+        1068,
+        1248
+      ],
+      "art_retention": 0.615,
+      "water_fit_mean_px_at_30pct": 0.93,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 21,
+      "source": "nile_21_right20_west.png",
+      "side": "west",
+      "route": "Damietta Branch",
+      "station": 53,
+      "anchor_lonlat": [
+        31.69441,
+        31.3154
+      ],
+      "bounds_native_px": [
+        1217,
+        217,
+        1457,
+        457
+      ],
+      "art_retention": 0.774,
+      "water_fit_mean_px_at_30pct": 2.7,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 22,
+      "source": "nile_22_right20_east.png",
+      "side": "east",
+      "route": "Damietta Branch",
+      "station": 53,
+      "anchor_lonlat": [
+        31.69441,
+        31.3154
+      ],
+      "bounds_native_px": [
+        1282,
+        215,
+        1522,
+        455
+      ],
+      "art_retention": 0.794,
+      "water_fit_mean_px_at_30pct": 1.5,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 23,
+      "source": "nile_23_right40_west.png",
+      "side": "west",
+      "route": "Damietta Branch",
+      "station": 88,
+      "anchor_lonlat": [
+        31.61925,
+        31.20223
+      ],
+      "bounds_native_px": [
+        1163,
+        280,
+        1403,
+        520
+      ],
+      "art_retention": 0.779,
+      "water_fit_mean_px_at_30pct": 1.91,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 24,
+      "source": "nile_24_right40_east.png",
+      "side": "east",
+      "route": "Damietta Branch",
+      "station": 88,
+      "anchor_lonlat": [
+        31.61925,
+        31.20223
+      ],
+      "bounds_native_px": [
+        1237,
+        258,
+        1477,
+        498
+      ],
+      "art_retention": 0.793,
+      "water_fit_mean_px_at_30pct": 3.42,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 23,
+      "source": "nile_23_right40_west.png",
+      "side": "west",
+      "route": "Damietta Branch",
+      "station": 123,
+      "anchor_lonlat": [
+        31.45091,
+        31.15535
+      ],
+      "bounds_native_px": [
+        1045,
+        380,
+        1285,
+        620
+      ],
+      "art_retention": 0.894,
+      "water_fit_mean_px_at_30pct": 1.95,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 24,
+      "source": "nile_24_right40_east.png",
+      "side": "east",
+      "route": "Damietta Branch",
+      "station": 123,
+      "anchor_lonlat": [
+        31.45091,
+        31.15535
+      ],
+      "bounds_native_px": [
+        1133,
+        332,
+        1373,
+        572
+      ],
+      "art_retention": 0.617,
+      "water_fit_mean_px_at_30pct": 1.16,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 23,
+      "source": "nile_23_right40_west.png",
+      "side": "west",
+      "route": "Damietta Branch",
+      "station": 158,
+      "anchor_lonlat": [
+        31.31944,
+        31.02219
+      ],
+      "bounds_native_px": [
+        1018,
+        423,
+        1258,
+        663
+      ],
+      "art_retention": 0.829,
+      "water_fit_mean_px_at_30pct": 1.59,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 24,
+      "source": "nile_24_right40_east.png",
+      "side": "east",
+      "route": "Damietta Branch",
+      "station": 158,
+      "anchor_lonlat": [
+        31.31944,
+        31.02219
+      ],
+      "bounds_native_px": [
+        1052,
+        428,
+        1292,
+        668
+      ],
+      "art_retention": 0.794,
+      "water_fit_mean_px_at_30pct": 0.59,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 4,
+      "source": "nile_04_papyrus_marsh_west.png",
+      "side": "west",
+      "route": "Damietta Branch",
+      "station": 193,
+      "anchor_lonlat": [
+        31.23852,
+        30.88227
+      ],
+      "bounds_native_px": [
+        1003,
+        562,
+        1088,
+        815
+      ],
+      "art_retention": 0.821,
+      "water_fit_mean_px_at_30pct": 1.44,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 5,
+      "source": "nile_05_delta_east.png",
+      "side": "east",
+      "route": "Damietta Branch",
+      "station": 193,
+      "anchor_lonlat": [
+        31.23852,
+        30.88227
+      ],
+      "bounds_native_px": [
+        1065,
+        547,
+        1150,
+        800
+      ],
+      "art_retention": 0.709,
+      "water_fit_mean_px_at_30pct": 1.41,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 2,
+      "source": "nile_02_palm_groves_west.png",
+      "side": "west",
+      "route": "Damietta Branch",
+      "station": 228,
+      "anchor_lonlat": [
+        31.25504,
+        30.73401
+      ],
+      "bounds_native_px": [
+        1002,
+        625,
+        1087,
+        878
+      ],
+      "art_retention": 0.848,
+      "water_fit_mean_px_at_30pct": 0.6,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 1,
+      "source": "nile_01_wheat_village_east.png",
+      "side": "east",
+      "route": "Damietta Branch",
+      "station": 228,
+      "anchor_lonlat": [
+        31.25504,
+        30.73401
+      ],
+      "bounds_native_px": [
+        1072,
+        645,
+        1157,
+        898
+      ],
+      "art_retention": 0.947,
+      "water_fit_mean_px_at_30pct": 0.57,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 21,
+      "source": "nile_21_right20_west.png",
+      "side": "west",
+      "route": "Damietta Branch",
+      "station": 263,
+      "anchor_lonlat": [
+        31.2548,
+        30.54974
+      ],
+      "bounds_native_px": [
+        918,
+        767,
+        1158,
+        1007
+      ],
+      "art_retention": 0.862,
+      "water_fit_mean_px_at_30pct": 1.86,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 22,
+      "source": "nile_22_right20_east.png",
+      "side": "east",
+      "route": "Damietta Branch",
+      "station": 263,
+      "anchor_lonlat": [
+        31.2548,
+        30.54974
+      ],
+      "bounds_native_px": [
+        983,
+        780,
+        1223,
+        1020
+      ],
+      "art_retention": 0.852,
+      "water_fit_mean_px_at_30pct": 1.29,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 23,
+      "source": "nile_23_right40_west.png",
+      "side": "west",
+      "route": "Damietta Branch",
+      "station": 298,
+      "anchor_lonlat": [
+        31.13496,
+        30.44144
+      ],
+      "bounds_native_px": [
+        863,
+        882,
+        1103,
+        1122
+      ],
+      "art_retention": 0.813,
+      "water_fit_mean_px_at_30pct": 1.21,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 24,
+      "source": "nile_24_right40_east.png",
+      "side": "east",
+      "route": "Damietta Branch",
+      "station": 298,
+      "anchor_lonlat": [
+        31.13496,
+        30.44144
+      ],
+      "bounds_native_px": [
+        938,
+        833,
+        1178,
+        1073
+      ],
+      "art_retention": 0.778,
+      "water_fit_mean_px_at_30pct": 2.88,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 4,
+      "source": "nile_04_papyrus_marsh_west.png",
+      "side": "west",
+      "route": "Damietta Branch",
+      "station": 333,
+      "anchor_lonlat": [
+        31.09155,
+        30.34473
+      ],
+      "bounds_native_px": [
+        912,
+        948,
+        997,
+        1202
+      ],
+      "art_retention": 0.727,
+      "water_fit_mean_px_at_30pct": 1.21,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 5,
+      "source": "nile_05_delta_east.png",
+      "side": "east",
+      "route": "Damietta Branch",
+      "station": 333,
+      "anchor_lonlat": [
+        31.09155,
+        30.34473
+      ],
+      "bounds_native_px": [
+        987,
+        933,
+        1072,
+        1187
+      ],
+      "art_retention": 0.742,
+      "water_fit_mean_px_at_30pct": 1.31,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 8,
+      "source": "nile_08_giza_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 18,
+      "anchor_lonlat": [
+        31.22346,
+        30.02451
+      ],
+      "bounds_native_px": [
+        998,
+        1135,
+        1067,
+        1338
+      ],
+      "art_retention": 0.699,
+      "water_fit_mean_px_at_30pct": 0.96,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.16889
+    },
+    {
+      "sprite": 7,
+      "source": "nile_07_cairo_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 18,
+      "anchor_lonlat": [
+        31.22346,
+        30.02451
+      ],
+      "bounds_native_px": [
+        1058,
+        1160,
+        1127,
+        1363
+      ],
+      "art_retention": 0.756,
+      "water_fit_mean_px_at_30pct": 0.96,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.16889
+    },
+    {
+      "sprite": 6,
+      "source": "nile_06_memphis_saqqara_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 50,
+      "anchor_lonlat": [
+        31.29284,
+        29.86273
+      ],
+      "bounds_native_px": [
+        1028,
+        1315,
+        1097,
+        1518
+      ],
+      "art_retention": 0.869,
+      "water_fit_mean_px_at_30pct": 1.05,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.16889
+    },
+    {
+      "sprite": 7,
+      "source": "nile_07_cairo_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 50,
+      "anchor_lonlat": [
+        31.29284,
+        29.86273
+      ],
+      "bounds_native_px": [
+        1088,
+        1303,
+        1157,
+        1507
+      ],
+      "art_retention": 0.78,
+      "water_fit_mean_px_at_30pct": 0.88,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.16889
+    },
+    {
+      "sprite": 9,
+      "source": "nile_09_meidum_fayum_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 82,
+      "anchor_lonlat": [
+        31.28379,
+        29.69247
+      ],
+      "bounds_native_px": [
+        1037,
+        1397,
+        1105,
+        1600
+      ],
+      "art_retention": 0.852,
+      "water_fit_mean_px_at_30pct": 0.24,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.16889
+    },
+    {
+      "sprite": 3,
+      "source": "nile_03_limestone_cliffs_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 82,
+      "anchor_lonlat": [
+        31.28379,
+        29.69247
+      ],
+      "bounds_native_px": [
+        1095,
+        1437,
+        1163,
+        1640
+      ],
+      "art_retention": 0.904,
+      "water_fit_mean_px_at_30pct": 0.37,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.16889
+    },
+    {
+      "sprite": 9,
+      "source": "nile_09_meidum_fayum_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 114,
+      "anchor_lonlat": [
+        31.26792,
+        29.538
+      ],
+      "bounds_native_px": [
+        1012,
+        1435,
+        1097,
+        1688
+      ],
+      "art_retention": 0.878,
+      "water_fit_mean_px_at_30pct": 0.74,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 3,
+      "source": "nile_03_limestone_cliffs_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 114,
+      "anchor_lonlat": [
+        31.26792,
+        29.538
+      ],
+      "bounds_native_px": [
+        1085,
+        1470,
+        1170,
+        1723
+      ],
+      "art_retention": 0.879,
+      "water_fit_mean_px_at_30pct": 1.35,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 6,
+      "source": "nile_06_memphis_saqqara_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 146,
+      "anchor_lonlat": [
+        31.22483,
+        29.37595
+      ],
+      "bounds_native_px": [
+        983,
+        1622,
+        1068,
+        1875
+      ],
+      "art_retention": 0.907,
+      "water_fit_mean_px_at_30pct": 0.67,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 3,
+      "source": "nile_03_limestone_cliffs_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 146,
+      "anchor_lonlat": [
+        31.22483,
+        29.37595
+      ],
+      "bounds_native_px": [
+        1058,
+        1627,
+        1143,
+        1880
+      ],
+      "art_retention": 0.887,
+      "water_fit_mean_px_at_30pct": 0.54,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 21,
+      "source": "nile_21_right20_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 178,
+      "anchor_lonlat": [
+        31.2053,
+        29.20436
+      ],
+      "bounds_native_px": [
+        902,
+        1735,
+        1142,
+        1975
+      ],
+      "art_retention": 0.882,
+      "water_fit_mean_px_at_30pct": 1.69,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 22,
+      "source": "nile_22_right20_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 178,
+      "anchor_lonlat": [
+        31.2053,
+        29.20436
+      ],
+      "bounds_native_px": [
+        967,
+        1747,
+        1207,
+        1987
+      ],
+      "art_retention": 0.866,
+      "water_fit_mean_px_at_30pct": 2.0,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 23,
+      "source": "nile_23_right40_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 210,
+      "anchor_lonlat": [
+        31.0976,
+        29.05706
+      ],
+      "bounds_native_px": [
+        840,
+        1863,
+        1080,
+        2103
+      ],
+      "art_retention": 0.915,
+      "water_fit_mean_px_at_30pct": 0.77,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 24,
+      "source": "nile_24_right40_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 210,
+      "anchor_lonlat": [
+        31.0976,
+        29.05706
+      ],
+      "bounds_native_px": [
+        902,
+        1842,
+        1142,
+        2082
+      ],
+      "art_retention": 0.868,
+      "water_fit_mean_px_at_30pct": 2.25,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 23,
+      "source": "nile_23_right40_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 242,
+      "anchor_lonlat": [
+        30.98419,
+        28.91661
+      ],
+      "bounds_native_px": [
+        795,
+        1923,
+        1035,
+        2163
+      ],
+      "art_retention": 0.933,
+      "water_fit_mean_px_at_30pct": 1.64,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 24,
+      "source": "nile_24_right40_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 242,
+      "anchor_lonlat": [
+        30.98419,
+        28.91661
+      ],
+      "bounds_native_px": [
+        843,
+        1928,
+        1083,
+        2168
+      ],
+      "art_retention": 0.885,
+      "water_fit_mean_px_at_30pct": 1.74,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 21,
+      "source": "nile_21_right20_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 274,
+      "anchor_lonlat": [
+        30.90748,
+        28.76155
+      ],
+      "bounds_native_px": [
+        727,
+        2053,
+        967,
+        2293
+      ],
+      "art_retention": 0.848,
+      "water_fit_mean_px_at_30pct": 1.19,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 22,
+      "source": "nile_22_right20_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 274,
+      "anchor_lonlat": [
+        30.90748,
+        28.76155
+      ],
+      "bounds_native_px": [
+        792,
+        2052,
+        1032,
+        2292
+      ],
+      "art_retention": 0.846,
+      "water_fit_mean_px_at_30pct": 0.94,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 11,
+      "source": "nile_11_hermopolis_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 306,
+      "anchor_lonlat": [
+        30.84362,
+        28.60061
+      ],
+      "bounds_native_px": [
+        742,
+        2182,
+        827,
+        2435
+      ],
+      "art_retention": 0.879,
+      "water_fit_mean_px_at_30pct": 1.68,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 10,
+      "source": "nile_10_minya_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 306,
+      "anchor_lonlat": [
+        30.84362,
+        28.60061
+      ],
+      "bounds_native_px": [
+        817,
+        2207,
+        902,
+        2460
+      ],
+      "art_retention": 0.906,
+      "water_fit_mean_px_at_30pct": 0.91,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 21,
+      "source": "nile_21_right20_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 338,
+      "anchor_lonlat": [
+        30.82644,
+        28.43166
+      ],
+      "bounds_native_px": [
+        648,
+        2317,
+        888,
+        2557
+      ],
+      "art_retention": 0.885,
+      "water_fit_mean_px_at_30pct": 1.72,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 22,
+      "source": "nile_22_right20_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 338,
+      "anchor_lonlat": [
+        30.82644,
+        28.43166
+      ],
+      "bounds_native_px": [
+        713,
+        2303,
+        953,
+        2543
+      ],
+      "art_retention": 0.862,
+      "water_fit_mean_px_at_30pct": 2.0,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 11,
+      "source": "nile_11_hermopolis_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 370,
+      "anchor_lonlat": [
+        30.73898,
+        28.28191
+      ],
+      "bounds_native_px": [
+        688,
+        2410,
+        773,
+        2663
+      ],
+      "art_retention": 0.827,
+      "water_fit_mean_px_at_30pct": 1.61,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 12,
+      "source": "nile_12_beni_hasan_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 370,
+      "anchor_lonlat": [
+        30.73898,
+        28.28191
+      ],
+      "bounds_native_px": [
+        748,
+        2377,
+        833,
+        2630
+      ],
+      "art_retention": 0.612,
+      "water_fit_mean_px_at_30pct": 1.69,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 17,
+      "source": "nile_17_left30_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 402,
+      "anchor_lonlat": [
+        30.75702,
+        28.11283
+      ],
+      "bounds_native_px": [
+        640,
+        2545,
+        880,
+        2785
+      ],
+      "art_retention": 0.901,
+      "water_fit_mean_px_at_30pct": 3.32,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 18,
+      "source": "nile_18_left30_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 402,
+      "anchor_lonlat": [
+        30.75702,
+        28.11283
+      ],
+      "bounds_native_px": [
+        715,
+        2525,
+        955,
+        2765
+      ],
+      "art_retention": 0.848,
+      "water_fit_mean_px_at_30pct": 1.26,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 11,
+      "source": "nile_11_hermopolis_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 434,
+      "anchor_lonlat": [
+        30.84943,
+        27.96537
+      ],
+      "bounds_native_px": [
+        745,
+        2638,
+        830,
+        2892
+      ],
+      "art_retention": 0.738,
+      "water_fit_mean_px_at_30pct": 2.21,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 10,
+      "source": "nile_10_minya_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 434,
+      "anchor_lonlat": [
+        30.84943,
+        27.96537
+      ],
+      "bounds_native_px": [
+        820,
+        2663,
+        905,
+        2917
+      ],
+      "art_retention": 0.867,
+      "water_fit_mean_px_at_30pct": 1.05,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 9,
+      "source": "nile_09_meidum_fayum_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 466,
+      "anchor_lonlat": [
+        30.88405,
+        27.8032
+      ],
+      "bounds_native_px": [
+        755,
+        2723,
+        840,
+        2977
+      ],
+      "art_retention": 0.844,
+      "water_fit_mean_px_at_30pct": 1.75,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 12,
+      "source": "nile_12_beni_hasan_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 466,
+      "anchor_lonlat": [
+        30.88405,
+        27.8032
+      ],
+      "bounds_native_px": [
+        827,
+        2682,
+        912,
+        2935
+      ],
+      "art_retention": 0.968,
+      "water_fit_mean_px_at_30pct": 0.8,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 13,
+      "source": "nile_13_asyut_abydos_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 498,
+      "anchor_lonlat": [
+        30.87583,
+        27.63402
+      ],
+      "bounds_native_px": [
+        760,
+        2832,
+        845,
+        3085
+      ],
+      "art_retention": 0.881,
+      "water_fit_mean_px_at_30pct": 0.66,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 12,
+      "source": "nile_12_beni_hasan_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 498,
+      "anchor_lonlat": [
+        30.87583,
+        27.63402
+      ],
+      "bounds_native_px": [
+        833,
+        2763,
+        918,
+        3017
+      ],
+      "art_retention": 0.92,
+      "water_fit_mean_px_at_30pct": 0.85,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 17,
+      "source": "nile_17_left30_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 530,
+      "anchor_lonlat": [
+        30.85049,
+        27.46493
+      ],
+      "bounds_native_px": [
+        712,
+        3012,
+        952,
+        3252
+      ],
+      "art_retention": 0.893,
+      "water_fit_mean_px_at_30pct": 3.05,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 18,
+      "source": "nile_18_left30_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 530,
+      "anchor_lonlat": [
+        30.85049,
+        27.46493
+      ],
+      "bounds_native_px": [
+        787,
+        3005,
+        1027,
+        3245
+      ],
+      "art_retention": 0.859,
+      "water_fit_mean_px_at_30pct": 1.93,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 19,
+      "source": "nile_19_left50_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 562,
+      "anchor_lonlat": [
+        30.96548,
+        27.34901
+      ],
+      "bounds_native_px": [
+        772,
+        3098,
+        1012,
+        3338
+      ],
+      "art_retention": 0.798,
+      "water_fit_mean_px_at_30pct": 2.7,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 20,
+      "source": "nile_20_left50_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 562,
+      "anchor_lonlat": [
+        30.96548,
+        27.34901
+      ],
+      "bounds_native_px": [
+        800,
+        3087,
+        1040,
+        3327
+      ],
+      "art_retention": 0.82,
+      "water_fit_mean_px_at_30pct": 1.08,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 19,
+      "source": "nile_19_left50_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 594,
+      "anchor_lonlat": [
+        31.11304,
+        27.255
+      ],
+      "bounds_native_px": [
+        867,
+        3180,
+        1107,
+        3420
+      ],
+      "art_retention": 0.799,
+      "water_fit_mean_px_at_30pct": 1.52,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 20,
+      "source": "nile_20_left50_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 594,
+      "anchor_lonlat": [
+        31.11304,
+        27.255
+      ],
+      "bounds_native_px": [
+        868,
+        3142,
+        1108,
+        3382
+      ],
+      "art_retention": 0.874,
+      "water_fit_mean_px_at_30pct": 0.35,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 19,
+      "source": "nile_19_left50_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 626,
+      "anchor_lonlat": [
+        31.21638,
+        27.16718
+      ],
+      "bounds_native_px": [
+        880,
+        3190,
+        1120,
+        3430
+      ],
+      "art_retention": 0.781,
+      "water_fit_mean_px_at_30pct": 1.32,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 20,
+      "source": "nile_20_left50_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 626,
+      "anchor_lonlat": [
+        31.21638,
+        27.16718
+      ],
+      "bounds_native_px": [
+        908,
+        3178,
+        1148,
+        3418
+      ],
+      "art_retention": 0.85,
+      "water_fit_mean_px_at_30pct": 1.28,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 17,
+      "source": "nile_17_left30_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 658,
+      "anchor_lonlat": [
+        31.33462,
+        27.05143
+      ],
+      "bounds_native_px": [
+        983,
+        3282,
+        1223,
+        3522
+      ],
+      "art_retention": 0.841,
+      "water_fit_mean_px_at_30pct": 0.98,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 18,
+      "source": "nile_18_left30_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 658,
+      "anchor_lonlat": [
+        31.33462,
+        27.05143
+      ],
+      "bounds_native_px": [
+        1072,
+        3288,
+        1312,
+        3528
+      ],
+      "art_retention": 0.89,
+      "water_fit_mean_px_at_30pct": 1.63,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 19,
+      "source": "nile_19_left50_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 690,
+      "anchor_lonlat": [
+        31.46947,
+        26.92308
+      ],
+      "bounds_native_px": [
+        1030,
+        3352,
+        1270,
+        3592
+      ],
+      "art_retention": 0.798,
+      "water_fit_mean_px_at_30pct": 4.64,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 20,
+      "source": "nile_20_left50_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 690,
+      "anchor_lonlat": [
+        31.46947,
+        26.92308
+      ],
+      "bounds_native_px": [
+        1072,
+        3353,
+        1312,
+        3593
+      ],
+      "art_retention": 0.786,
+      "water_fit_mean_px_at_30pct": 5.08,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 19,
+      "source": "nile_19_left50_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 722,
+      "anchor_lonlat": [
+        31.55086,
+        26.76293
+      ],
+      "bounds_native_px": [
+        1163,
+        3547,
+        1403,
+        3787
+      ],
+      "art_retention": 0.792,
+      "water_fit_mean_px_at_30pct": 4.62,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 20,
+      "source": "nile_20_left50_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 722,
+      "anchor_lonlat": [
+        31.55086,
+        26.76293
+      ],
+      "bounds_native_px": [
+        1190,
+        3535,
+        1430,
+        3775
+      ],
+      "art_retention": 0.74,
+      "water_fit_mean_px_at_30pct": 3.97,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 17,
+      "source": "nile_17_left30_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 754,
+      "anchor_lonlat": [
+        31.67014,
+        26.63922
+      ],
+      "bounds_native_px": [
+        1175,
+        3552,
+        1415,
+        3792
+      ],
+      "art_retention": 0.903,
+      "water_fit_mean_px_at_30pct": 0.78,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 18,
+      "source": "nile_18_left30_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 754,
+      "anchor_lonlat": [
+        31.67014,
+        26.63922
+      ],
+      "bounds_native_px": [
+        1263,
+        3572,
+        1503,
+        3812
+      ],
+      "art_retention": 0.805,
+      "water_fit_mean_px_at_30pct": 1.83,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 19,
+      "source": "nile_19_left50_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 786,
+      "anchor_lonlat": [
+        31.75155,
+        26.55263
+      ],
+      "bounds_native_px": [
+        1240,
+        3630,
+        1480,
+        3870
+      ],
+      "art_retention": 0.693,
+      "water_fit_mean_px_at_30pct": 3.24,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 20,
+      "source": "nile_20_left50_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 786,
+      "anchor_lonlat": [
+        31.75155,
+        26.55263
+      ],
+      "bounds_native_px": [
+        1255,
+        3605,
+        1495,
+        3845
+      ],
+      "art_retention": 0.779,
+      "water_fit_mean_px_at_30pct": 3.47,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 17,
+      "source": "nile_17_left30_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 818,
+      "anchor_lonlat": [
+        31.81773,
+        26.43214
+      ],
+      "bounds_native_px": [
+        1298,
+        3713,
+        1538,
+        3953
+      ],
+      "art_retention": 0.836,
+      "water_fit_mean_px_at_30pct": 0.92,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 18,
+      "source": "nile_18_left30_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 818,
+      "anchor_lonlat": [
+        31.81773,
+        26.43214
+      ],
+      "bounds_native_px": [
+        1387,
+        3720,
+        1627,
+        3960
+      ],
+      "art_retention": 0.806,
+      "water_fit_mean_px_at_30pct": 1.16,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 19,
+      "source": "nile_19_left50_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 850,
+      "anchor_lonlat": [
+        31.95344,
+        26.31275
+      ],
+      "bounds_native_px": [
+        1427,
+        3857,
+        1667,
+        4097
+      ],
+      "art_retention": 0.671,
+      "water_fit_mean_px_at_30pct": 2.34,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 20,
+      "source": "nile_20_left50_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 850,
+      "anchor_lonlat": [
+        31.95344,
+        26.31275
+      ],
+      "bounds_native_px": [
+        1427,
+        3818,
+        1667,
+        4058
+      ],
+      "art_retention": 0.763,
+      "water_fit_mean_px_at_30pct": 0.79,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 25,
+      "source": "nile_25_qena_south.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 882,
+      "anchor_lonlat": [
+        32.037,
+        26.17183
+      ],
+      "bounds_native_px": [
+        1448,
+        3998,
+        1778,
+        4108
+      ],
+      "art_retention": 0.729,
+      "water_fit_mean_px_at_30pct": 8.37,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.275
+    },
+    {
+      "sprite": 26,
+      "source": "nile_26_qena_north.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 882,
+      "anchor_lonlat": [
+        32.037,
+        26.17183
+      ],
+      "bounds_native_px": [
+        1473,
+        3985,
+        1803,
+        4095
+      ],
+      "art_retention": 0.783,
+      "water_fit_mean_px_at_30pct": 6.72,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.275
+    },
+    {
+      "sprite": 19,
+      "source": "nile_19_left50_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 914,
+      "anchor_lonlat": [
+        32.15507,
+        26.16328
+      ],
+      "bounds_native_px": [
+        1492,
+        3922,
+        1732,
+        4162
+      ],
+      "art_retention": 0.666,
+      "water_fit_mean_px_at_30pct": 1.57,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 20,
+      "source": "nile_20_left50_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 914,
+      "anchor_lonlat": [
+        32.15507,
+        26.16328
+      ],
+      "bounds_native_px": [
+        1545,
+        3923,
+        1785,
+        4163
+      ],
+      "art_retention": 0.746,
+      "water_fit_mean_px_at_30pct": 0.91,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 25,
+      "source": "nile_25_qena_south.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 946,
+      "anchor_lonlat": [
+        32.26398,
+        26.03037
+      ],
+      "bounds_native_px": [
+        1557,
+        4060,
+        1887,
+        4170
+      ],
+      "art_retention": 0.818,
+      "water_fit_mean_px_at_30pct": 5.25,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.275
+    },
+    {
+      "sprite": 26,
+      "source": "nile_26_qena_north.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 946,
+      "anchor_lonlat": [
+        32.26398,
+        26.03037
+      ],
+      "bounds_native_px": [
+        1582,
+        4033,
+        1912,
+        4143
+      ],
+      "art_retention": 0.775,
+      "water_fit_mean_px_at_30pct": 5.45,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.275
+    },
+    {
+      "sprite": 25,
+      "source": "nile_25_qena_south.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 978,
+      "anchor_lonlat": [
+        32.41247,
+        26.09603
+      ],
+      "bounds_native_px": [
+        1613,
+        4037,
+        1943,
+        4147
+      ],
+      "art_retention": 0.744,
+      "water_fit_mean_px_at_30pct": 4.44,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.275
+    },
+    {
+      "sprite": 26,
+      "source": "nile_26_qena_north.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 978,
+      "anchor_lonlat": [
+        32.41247,
+        26.09603
+      ],
+      "bounds_native_px": [
+        1638,
+        4010,
+        1968,
+        4120
+      ],
+      "art_retention": 0.825,
+      "water_fit_mean_px_at_30pct": 4.94,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.275
+    },
+    {
+      "sprite": 25,
+      "source": "nile_25_qena_south.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 1010,
+      "anchor_lonlat": [
+        32.59668,
+        26.13737
+      ],
+      "bounds_native_px": [
+        1760,
+        4033,
+        2090,
+        4143
+      ],
+      "art_retention": 0.846,
+      "water_fit_mean_px_at_30pct": 5.87,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.275
+    },
+    {
+      "sprite": 26,
+      "source": "nile_26_qena_north.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 1010,
+      "anchor_lonlat": [
+        32.59668,
+        26.13737
+      ],
+      "bounds_native_px": [
+        1798,
+        4007,
+        2128,
+        4117
+      ],
+      "art_retention": 0.798,
+      "water_fit_mean_px_at_30pct": 5.55,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.275
+    },
+    {
+      "sprite": 19,
+      "source": "nile_19_left50_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 1042,
+      "anchor_lonlat": [
+        32.7499,
+        26.1256
+      ],
+      "bounds_native_px": [
+        1865,
+        3945,
+        2105,
+        4185
+      ],
+      "art_retention": 0.585,
+      "water_fit_mean_px_at_30pct": 5.66,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 20,
+      "source": "nile_20_left50_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 1042,
+      "anchor_lonlat": [
+        32.7499,
+        26.1256
+      ],
+      "bounds_native_px": [
+        1920,
+        3960,
+        2160,
+        4200
+      ],
+      "art_retention": 0.669,
+      "water_fit_mean_px_at_30pct": 6.93,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 15,
+      "source": "nile_15_thebes_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 1074,
+      "anchor_lonlat": [
+        32.76831,
+        25.95821
+      ],
+      "bounds_native_px": [
+        1978,
+        4033,
+        2063,
+        4287
+      ],
+      "art_retention": 0.767,
+      "water_fit_mean_px_at_30pct": 1.01,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 14,
+      "source": "nile_14_qena_dendera_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 1074,
+      "anchor_lonlat": [
+        32.76831,
+        25.95821
+      ],
+      "bounds_native_px": [
+        2067,
+        4082,
+        2152,
+        4335
+      ],
+      "art_retention": 0.919,
+      "water_fit_mean_px_at_30pct": 0.64,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.21111
+    },
+    {
+      "sprite": 21,
+      "source": "nile_21_right20_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 1106,
+      "anchor_lonlat": [
+        32.76484,
+        25.80353
+      ],
+      "bounds_native_px": [
+        1908,
+        4135,
+        2148,
+        4375
+      ],
+      "art_retention": 0.823,
+      "water_fit_mean_px_at_30pct": 2.41,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 22,
+      "source": "nile_22_right20_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 1106,
+      "anchor_lonlat": [
+        32.76484,
+        25.80353
+      ],
+      "bounds_native_px": [
+        1960,
+        4173,
+        2200,
+        4413
+      ],
+      "art_retention": 0.803,
+      "water_fit_mean_px_at_30pct": 1.23,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 23,
+      "source": "nile_23_right40_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 1138,
+      "anchor_lonlat": [
+        32.62915,
+        25.69455
+      ],
+      "bounds_native_px": [
+        1840,
+        4277,
+        2080,
+        4517
+      ],
+      "art_retention": 0.839,
+      "water_fit_mean_px_at_30pct": 0.83,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 24,
+      "source": "nile_24_right40_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 1138,
+      "anchor_lonlat": [
+        32.62915,
+        25.69455
+      ],
+      "bounds_native_px": [
+        1875,
+        4295,
+        2115,
+        4535
+      ],
+      "art_retention": 0.814,
+      "water_fit_mean_px_at_30pct": 2.56,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 21,
+      "source": "nile_21_right20_west.png",
+      "side": "west",
+      "route": "Nile",
+      "station": 1170,
+      "anchor_lonlat": [
+        32.48786,
+        25.58575
+      ],
+      "bounds_native_px": [
+        1797,
+        4333,
+        2037,
+        4573
+      ],
+      "art_retention": 0.821,
+      "water_fit_mean_px_at_30pct": 4.0,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 22,
+      "source": "nile_22_right20_east.png",
+      "side": "east",
+      "route": "Nile",
+      "station": 1170,
+      "anchor_lonlat": [
+        32.48786,
+        25.58575
+      ],
+      "bounds_native_px": [
+        1862,
+        4333,
+        2102,
+        4573
+      ],
+      "art_retention": 0.697,
+      "water_fit_mean_px_at_30pct": 3.71,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.2
+    },
+    {
+      "sprite": 25,
+      "source": "nile_25_qena_south.png",
+      "side": "south",
+      "route": "Nile",
+      "station": "Qena reach",
+      "anchor_lonlat": [
+        32.4914,
+        26.11866
+      ],
+      "bounds_native_px": [
+        1688,
+        4040,
+        1975,
+        4135
+      ],
+      "art_retention": 0.865,
+      "water_fit_mean_px_at_30pct": 5.45,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.23889
+    },
+    {
+      "sprite": 26,
+      "source": "nile_26_qena_north.png",
+      "side": "north",
+      "route": "Nile",
+      "station": "Qena reach",
+      "anchor_lonlat": [
+        32.4914,
+        26.11866
+      ],
+      "bounds_native_px": [
+        1792,
+        4018,
+        2078,
+        4113
+      ],
+      "art_retention": 0.749,
+      "water_fit_mean_px_at_30pct": 5.33,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.23889
+    },
+    {
+      "sprite": 27,
+      "source": "nile_27_qena_outer.png",
+      "side": "outer",
+      "route": "Nile",
+      "station": "Qena elbow",
+      "anchor_lonlat": [
+        32.68578,
+        26.15733
+      ],
+      "bounds_native_px": [
+        1878,
+        3972,
+        2165,
+        4258
+      ],
+      "art_retention": 0.839,
+      "water_fit_mean_px_at_30pct": 2.46,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.23889
+    },
+    {
+      "sprite": 28,
+      "source": "nile_28_qena_inner.png",
+      "side": "inner",
+      "route": "Nile",
+      "station": "Qena elbow",
+      "anchor_lonlat": [
+        32.68578,
+        26.15733
+      ],
+      "bounds_native_px": [
+        1875,
+        3940,
+        2162,
+        4227
+      ],
+      "art_retention": 0.821,
+      "water_fit_mean_px_at_30pct": 2.46,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.23889
+    },
+    {
+      "sprite": 29,
+      "source": "nile_29_nag_hammadi_outer.png",
+      "side": "outer",
+      "route": "Nile",
+      "station": "Nag Hammadi",
+      "anchor_lonlat": [
+        32.24158,
+        26.05263
+      ],
+      "bounds_native_px": [
+        1585,
+        3947,
+        1872,
+        4233
+      ],
+      "art_retention": 0.792,
+      "water_fit_mean_px_at_30pct": 4.84,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.23889
+    },
+    {
+      "sprite": 30,
+      "source": "nile_30_nag_hammadi_inner.png",
+      "side": "inner",
+      "route": "Nile",
+      "station": "Nag Hammadi",
+      "anchor_lonlat": [
+        32.24158,
+        26.05263
+      ],
+      "bounds_native_px": [
+        1585,
+        3957,
+        1872,
+        4243
+      ],
+      "art_retention": 0.716,
+      "water_fit_mean_px_at_30pct": 3.9,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.23889
+    },
+    {
+      "sprite": 31,
+      "source": "nile_31_delta_apex.png",
+      "side": "both",
+      "route": "Nile",
+      "station": "Delta apex",
+      "anchor_lonlat": [
+        31.23691,
+        30.12385
+      ],
+      "bounds_native_px": [
+        915,
+        1078,
+        1225,
+        1388
+      ],
+      "art_retention": 0.598,
+      "water_fit_mean_px_at_30pct": 7.09,
+      "river_land_overlap_px": 0,
+      "rotation_degrees": 0,
+      "mirror": false,
+      "uniform_scale": 0.25833
+    }
+  ],
+  "local_preview": "Georeferenced overlay on unchanged November atlas; existing title and principal labels protected. Full layer is rendered under labels in stage2."
+}
